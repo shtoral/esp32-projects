@@ -6,8 +6,10 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - Standard breadboard
 - Male-to-male jumper wires
 - 2510SR-1 LED Bar, LED, RGB LED, push button
-- 220 Ω and 1k Ω resistors
+- 220 Ω, 1 kΩ, 10 kΩ resistors
 - 8-channel USB logic analyser (PulseView)
+- NPN transistor 
+- Active and Passive buzzer
 
 ## 01 - Basics
 - **Alternate LEDs**: Alternates the onboard LED with a breadboard LED on GPIO 21, controlling two output pins.
@@ -31,6 +33,10 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 ## 04 - RGB
 - **RGB LED Colors**: Cycles through six colors by mixing red, green and blue with PWM on three LEDC channels, using a `setColor()` function that inverts values for a common anode LED.
 - **RGB LED Random Colors**: Uses `random()` to select random r, g and b values to display random colors.
+
+## 05 - Buzzer
+- **Active Buzzer**: Sounds an active buzzer while a button is held, switching it through an NPN transistor because it can draw more current than a GPIO pin should supply.
+- **Buzzer Scale**: Plays a C major scale on a passive buzzer from an array of notes, using PWM frequency to set the pitch and duty cycle to set the volume.
 
 ## Coming next
 - Reading sensors and potentiometers
