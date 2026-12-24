@@ -38,6 +38,8 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - **Active Buzzer**: Sounds an active buzzer while a button is held, switching it through an NPN transistor because it can draw more current than a GPIO pin should supply.
 - **Buzzer Scale**: Plays a C major scale on a passive buzzer from an array of notes, using PWM frequency to set the pitch and duty cycle to set the volume.
 
+## 06 - Serial
+- **Serial LED Control**: Turns the onboard LED on or off using commands typed in the Serial Monitor, and prints a confirmation each time.
 ## Coming next
 - Reading sensors and potentiometers
 - Wi-Fi and camera projects
