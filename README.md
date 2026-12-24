@@ -20,7 +20,12 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - **Flowing Light Smooth**: Same sweep with equal timing, including the ends, by lighting LED 0 once in `setup()` instead of at the start of each loop.
 - **Flowing Light Smooth Flex**: Uses `sizeof()` instead of a hard fixed 10 or 9 to allow changing of LED amount.
 
+
+## 03 - PWM 
+- **Breathing LED**: Fades an LED up and down with PWM using the ESP32's LEDC hardware, stepping the duty cycle from 0 to 255 with `for` loops.
+
 ## Coming next
 - RGB LED color mixing
-- PWM fading
+- Logic analyser debugging
+- Reading sensors and potentiometers
 - Wi-Fi and camera projects
