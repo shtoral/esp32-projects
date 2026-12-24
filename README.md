@@ -5,8 +5,9 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - Freenove ESP32-S3-WROOM (Super Starter Kit) with GPIO extension board
 - Standard breadboard
 - Male-to-male jumper wires
-- 2510SR-1 LED Bar, LED, push button
+- 2510SR-1 LED Bar, LED, RGB LED, push button
 - 220 Ω and 1k Ω resistors
+- 8-channel USB logic analyser (PulseView)
 
 ## 01 - Basics
 - **Alternate LEDs**: Alternates the onboard LED with a breadboard LED on GPIO 21, controlling two output pins.
@@ -20,12 +21,17 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - **Flowing Light Smooth**: Same sweep with equal timing, including the ends, by lighting LED 0 once in `setup()` instead of at the start of each loop.
 - **Flowing Light Smooth Flex**: Uses `sizeof()` instead of a hard fixed 10 or 9 to allow changing of LED amount.
 
-
 ## 03 - PWM 
 - **Breathing LED**: Fades an LED up and down with PWM using the ESP32's LEDC hardware, stepping the duty cycle from 0 to 255 with `for` loops.
 
+![Logic analyser capture of the breathing LED's PWM signal](03-pwm/pwm_capture.png)
+
+*Breathing LED's PWM on GPIO 2, captured with a logic analyser in PulseView. The period is 1 ms, matching the 1 kHz set in code.*
+
+## 04 - RGB
+- **RGB LED Colors**: Cycles through six colors by mixing red, green and blue with PWM on three LEDC channels, using a `setColor()` function that inverts values for a common anode LED.
+- **RGB LED Random Colors**: Uses `random()` to select random r, g and b values to display random colors.
+
 ## Coming next
-- RGB LED color mixing
-- Logic analyser debugging
 - Reading sensors and potentiometers
 - Wi-Fi and camera projects
