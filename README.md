@@ -5,7 +5,7 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - Freenove ESP32-S3-WROOM (Super Starter Kit) with GPIO extension board
 - Standard breadboard
 - Male-to-male jumper wires
-- LED, push button
+- 2510SR-1 LED Bar, LED, push button
 - 220 Ω and 1k Ω resistors
 
 ## 01 - Basics
@@ -15,7 +15,12 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - **LampButton SwitchDebouncer**: Toggles an LED on each button press using edge detection, with a `delay(50)` to handle switch bouncing.
 - **LampButton Millis**: Toggles an LED with a non-blocking debounce using `millis()`, so the program never pauses.
 
+## 02 - LED bar
+- **Flowing Light Pause**: Sweeps a light back and forth across a 10-LED bar using an array of pins and forward/backward `for` loops, pausing at each end.
+- **Flowing Light Smooth**: Same sweep with equal timing, including the ends, by lighting LED 0 once in `setup()` instead of at the start of each loop.
+- **Flowing Light Smooth Flex**: Uses `sizeof()` instead of a hard fixed 10 or 9 to allow changing of LED amount.
+
 ## Coming next
-- LED bar with arrays
+- RGB LED color mixing
 - PWM fading
 - Wi-Fi and camera projects
