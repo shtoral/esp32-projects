@@ -1,6 +1,5 @@
 # ESP32 Projects
-C++ Projects I'm building to learn how the ESP32-S3 works and make more complex projects after
-
+C++ projects I'm building to learn how the ESP32-S3 works, following the Freenove Super Starter Kit tutorial with my own variations.
 ## Hardware
 - Freenove ESP32-S3-WROOM (Super Starter Kit) with GPIO extension board
 - Standard breadboard
@@ -11,6 +10,9 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - NPN transistor 
 - Active and Passive buzzer
 - Potentiometer
+
+## Software
+- Arduino IDE 2 with the esp32 board package **2.0.5** (the PWM functions changed in 3.x)
 
 ## 01 - Basics
 - **Alternate LEDs**: Alternates the onboard LED with a breadboard LED on GPIO 21, controlling two output pins.
@@ -36,7 +38,7 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - **RGB LED Random Colors**: Uses `random()` to select random r, g and b values to display random colors.
 
 ## 05 - Buzzer
-- **Active Buzzer**: Sounds an active buzzer while a button is held, switching it through an NPN transistor because it can draw more current than a GPIO pin should supply.
+- **Active Doorbell**: Sounds an active buzzer while a button is held, switching it through an NPN transistor because it can draw more current than a GPIO pin should supply.
 - **Buzzer Scale**: Plays a C major scale on a passive buzzer from an array of notes, using PWM frequency to set the pitch and duty cycle to set the volume.
 
 ## 06 - Serial
