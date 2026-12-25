@@ -10,6 +10,7 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 - 8-channel USB logic analyser (PulseView)
 - NPN transistor 
 - Active and Passive buzzer
+- Potentiometer
 
 ## 01 - Basics
 - **Alternate LEDs**: Alternates the onboard LED with a breadboard LED on GPIO 21, controlling two output pins.
@@ -40,6 +41,16 @@ C++ Projects I'm building to learn how the ESP32-S3 works and make more complex 
 
 ## 06 - Serial
 - **Serial LED Control**: Turns the onboard LED on or off using commands typed in the Serial Monitor, and prints a confirmation each time.
+
+## 07 - ADC
+- **Read Potentiometer**: Reads a potentiometer with the 12-bit ADC and converts the reading to a voltage, plotted live in the Serial Plotter.
+
+## 08 - Touch
+- **Read Touch**: Prints the raw value from a capacitive touch pin, used to choose a touch threshold.
+- **Touch Lamp**: Toggles an LED once per touch using edge detection, so holding the wire doesn't retrigger it.
+- **Touch Lamp Millis Debouncer**: Adds a non-blocking `millis()` debounce, so flicker as a finger lands or lifts isn't counted as extra touches.
+
 ## Coming next
-- Reading sensors and potentiometers
+- Light and Temperature sensors
+- Potentiometer-controlled LEDs
 - Wi-Fi and camera projects
